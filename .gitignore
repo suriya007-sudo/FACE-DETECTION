@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints
+*.pth
+*.pt
+
+# Streamlit
+.streamlit/
+temp_upload.wav
+
+# Local dataset files (avoid pushing large zips/wav files to GitHub)
+data/
+scratch/
+
+# Operating system files
+.DS_Store
+Thumbs.db
